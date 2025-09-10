@@ -4,7 +4,7 @@
 # 💫 About Me:
 🔭 I’m currently working on Cyber Security & Forensics<br>🌱 I’m currently learning Kali linux Tools<br>
 
-212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif
+![](/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif)
 
 
 # 💻 Tech Stack:
